@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEATHER APP</title>
+     <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head> 
+<body>
+      <label><h1>Search City</h1></label>
+    <div class="container">
+       
+        <input type="text" id="search"  placeholder="Enter city name" >
+          <button id="searchBtn">Search</button>
+    </div>
+        <p id="loading"></p>
+    <div class="weather-card">
+        <div class="datetime">
+          <div id="day-section">
+        
+        <p id="day">Day</p>
+    </div>
+     <div id="date-section">
+
+      <p id="date">Date</p>
+     </div>
+     <div id="time-section">
+      
+       <p id="time">Time</p>
+     </div>
+      </div> 
+         <p class="Updated">Last Updated:<span id="lastUpdated"></span></p>
+   
+     <div class="city-country-name">
+      
+       <span><span id="city"></span></span>
+        <span id="country"></span>
+        
+     </div>
+     <div class="temperature">
+         
+           <span id="temp"></span>&deg;C
+     </div>
+      <div class="feels-like">
+      
+   <span>Feels Like:<span id="feelslike"></span>°C</span>
+   </div>
+     <div class="weather-condition">
+   <img id="WeatherIcon" />
+   <span id="HotCold"></span>
+</div>
+     <div class="Humidity-Wind-container">
+        <div class="Humidity-Section">
+       
+        <span>Humidity:<span id="humidity">--</span>%</span>
+     </div> 
+     <div class="windSpeed-section">
+     
+        <span>Wind Speed:<span id="windspeed">--</span>km/h</span>
+     </div>
+     </div>
+       <div class="sunrise-sunset-container">
+    <div class="sunrise-section">
+        🌅 Sunrise: <span id="sunrise">--</span>
+    </div>
+   
+    <div class="sunset-section">
+        🌇 Sunset: <span id="sunset">--</span>
+    </div>
+</div>
+    </div>
+    <h2 id="forecast-heading" class="forecast-heading" style="text-align: center;">5-Day Forecast</h2>
+    <div id="forecast-container">
+     
+    </div>
+  <script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
